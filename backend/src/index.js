@@ -21,7 +21,7 @@ app.use(
       "http://localhost:5173",
       "http://localhost:5174",
       "https://www.firecode.in",
-      "https://firecode.onrender.com",
+      "https://firecodes.vercel.app",
     ],
     credentials: true
   })
